@@ -1,0 +1,1 @@
+ -As soon as media is attached to the RTCPeerConnection, **a negotiationneeded event is triggered **at the connection, so that ICE negotiation can be started
