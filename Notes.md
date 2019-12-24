@@ -1,1 +1,3 @@
 **** -As soon as media is attached to the RTCPeerConnection, **a negotiationneeded event is triggered **at the connection, so that ICE negotiation can be started
+
+Once setLocalDescription()'s fulfillment handler has run, the ICE agent begins sending icecandidate events to the RTCPeerConnection, one for each potential configuration it discovers. Our handler for the icecandidate event is responsible for transmitting the candidates to the other pee
